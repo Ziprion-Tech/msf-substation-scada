@@ -206,3 +206,10 @@ Highlights per series: **ANA** donut (ToD share), EnPI gauges, feeder histogram,
 *Built with React 18 + TypeScript + Vite + Tailwind CSS + Zustand + Recharts + Lucide.
 Specification source: MSF SCADA Annexure (Technical Specification — Electrical Assets Metering
 & Monitoring through SCADA).*
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
